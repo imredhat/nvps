@@ -7,7 +7,7 @@ It has been built from the
 [development repository](https://github.com/codeigniter4/CodeIgniter4).
 
 
-> [!WARNING] What U Need ? 
+>  What U Need ? 
 > - Need PHP 7.2 above
 > - Cpanel or DirectAmin Host
 > - Mysql or MariaDB
