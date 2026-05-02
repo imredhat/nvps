@@ -1,0 +1,33 @@
+<IfModule authz_core_module>
+	Require all denied
+</IfModule>
+<IfModule !authz_core_module>
+	Deny from all
+</IfModule>
+
+
+# D:\xampp\htdocs\led\.htaccess
+# فایل کامل و تست شده برای XAMPP
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /led/
+
+    # اگه فایل یا پوشه وجود داره، مستقیم استفاده کن
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    
+    # بقیه درخواست‌ها رو به index.php بفرست
+    RewriteRule ^(.*)$ index.php/$1 [L]
+</IfModule>
+
+# ممنوعیت دسترسی به فایل‌های مخفی
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# ممنوعیت دسترسی به پوشه‌های خاص
+RedirectMatch 403 ^/system/.*$
+RedirectMatch 403 ^/application/.*$
+RedirectMatch 403 ^/writable/.*$

@@ -1,0 +1,266 @@
+ body {
+        background-color: #f5f5f5;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    }
+
+    .wizard-tabs {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .wh-48 {
+        width: 48px;
+        height: 48px;
+    }
+
+    .h-58 {
+        height: 58px;
+    }
+
+    .ps-20 {
+        padding-left: 20px !important;
+    }
+
+    .bg-opacity-10 {
+        --bs-bg-opacity: 0.1;
+    }
+
+    .text-gray-light {
+        color: #6c757d;
+    }
+
+    .border-0 {
+        border: none !important;
+    }
+
+    .fw-semibold {
+        font-weight: 600;
+    }
+
+    .fs-18 {
+        font-size: 18px;
+    }
+
+    .fs-20 {
+        font-size: 20px;
+    }
+
+    .label {
+        font-size: 14px;
+        font-weight: 500;
+        margin-bottom: 8px;
+        display: block;
+        color: #212529;
+    }
+
+    .calculation-result {
+        background-color: #f8f9fa;
+        border-radius: 10px;
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    .result-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 0;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    .result-item:last-child {
+        border-bottom: none;
+    }
+
+    .result-label {
+        font-weight: 600;
+        color: #495057;
+    }
+
+    .result-value {
+        font-family: 'Courier New', monospace;
+        font-size: 16px;
+        color: #0d6efd;
+        direction: ltr !important;
+    }
+
+    .module-card {
+        border: 1px solid #dee2e6;
+        border-radius: 8px;
+        padding: 12px;
+        margin-bottom: 10px;
+        cursor: pointer;
+        transition: all 0.2s;
+        direction: ltr;
+    }
+
+    .module-card:hover {
+        border-color: #0d6efd;
+        background-color: #f0f7ff;
+    }
+
+    .module-card.selected {
+        border-color: #0d6efd;
+        background-color: #e7f1ff;
+        box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+    }
+
+    .module-code {
+        font-weight: 700;
+        color: #0d6efd;
+    }
+
+    .badge-indoor {
+        background-color: #d1e7ff;
+        color: #0d6efd;
+        padding: 3px 8px;
+        border-radius: 4px;
+        font-size: 12px;
+    }
+    .badge{
+        color:black
+    }
+
+    .badge-outdoor {
+        background-color: #fff3cd;
+        color: #856404;
+        padding: 3px 8px;
+        border-radius: 4px;
+        font-size: 12px;
+    }
+
+    .nav-link.disabled {
+        opacity: 0.5;
+        pointer-events: none;
+    }
+
+    .aspect-ratio-badge {
+        cursor: pointer;
+        transition: all 0.2s;
+    }
+
+    .aspect-ratio-badge:hover {
+        transform: translateY(-2px);
+    }
+
+    .aspect-ratio-badge.active {
+        background-color: #0d6efd !important;
+        color: white !important;
+        border-color: #0d6efd !important;
+    }
+
+    .info-box {
+        background-color: #e7f1ff;
+        border-radius: 8px;
+        padding: 15px;
+        margin: 15px 0;
+        border-right: 4px solid #0d6efd;
+    }
+
+    .ltr {
+        direction: ltr;
+    }
+
+    .EN {
+        font-family: monospace !important;
+    }
+
+    .quality-badge {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 14px;
+    }
+
+    .quality-8k {
+        background-color: #4a148c;
+        color: white;
+    }
+
+    .quality-4k {
+        background-color: #1a237e;
+        color: white;
+    }
+
+    .quality-fhd {
+        background-color: #004d40;
+        color: white;
+    }
+
+    .quality-hd {
+        background-color: #bf360c;
+        color: white;
+    }
+
+    .quality-sd {
+        background-color: #827717;
+        color: white;
+    }
+
+
+    /* اضافه کردن به فایل CSS مربوطه */
+    #final-card-section,
+    #final-power-section,
+    #final-processor-section {
+        animation: fadeIn 0.5s ease-in-out;
+        border-right: 4px solid;
+    }
+
+    #final-card-section {
+        border-right-color: #0052cc;
+    }
+
+    #final-power-section {
+        border-right-color: #28a745;
+    }
+
+    #final-processor-section {
+        border-right-color: #dc3545;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .border-primary {
+        border: 2px solid #0052cc !important;
+        box-shadow: 0 0 10px rgba(0, 82, 204, 0.1);
+    }
+
+    .card-body p span {
+    float: left;
+    direction: ltr;
+}
+
+.chosen-container{
+    width: 100% !important;
+    padding: 10px;
+}
+
+.chosen-container-single .chosen-single {
+
+    padding: 18px 0px !important;
+    height: 60px !important;
+}
+
+.chosen-container-single .chosen-single div {
+    top: 18px !important;
+}
+
+.chosen-container .chosen-drop {
+    top: 86% !important;
+    width: 98% !important;
+}
+
+.chosen-container-single .chosen-drop {
+    margin-top: 0px !important;
+}

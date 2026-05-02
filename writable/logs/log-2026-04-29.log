@@ -1,0 +1,204 @@
+DEBUG - 2026-04-29 14:44:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:44:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-29 14:44:33 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\Saber\Desktop\npvs\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Users\Saber\Desktop\npvs\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'npvs', 3306, '', 0)
+#1 C:\Users\Saber\Desktop\npvs\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\Saber\Desktop\npvs\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\Saber\Desktop\npvs\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\Saber\Desktop\npvs\system\Model.php(296): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\Saber\Desktop\npvs\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 C:\Users\Saber\Desktop\npvs\app\Controllers\Auth.php(32): CodeIgniter\BaseModel->first()
+#7 C:\Users\Saber\Desktop\npvs\system\CodeIgniter.php(951): App\Controllers\Auth->verify()
+#8 C:\Users\Saber\Desktop\npvs\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\Saber\Desktop\npvs\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\Saber\Desktop\npvs\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\Saber\Desktop\npvs\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\Saber\Desktop\npvs\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\Saber\Desktop\npvs\system\rewrite.php(44): require_once('C:\\Users\\Saber\\...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\Saber\Desktop\npvs\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\Users\Saber\Desktop\npvs\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\Saber\Desktop\npvs\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\Saber\Desktop\npvs\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\Saber\Desktop\npvs\system\Model.php(296): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\Saber\Desktop\npvs\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#5 C:\Users\Saber\Desktop\npvs\app\Controllers\Auth.php(32): CodeIgniter\BaseModel->first()
+#6 C:\Users\Saber\Desktop\npvs\system\CodeIgniter.php(951): App\Controllers\Auth->verify()
+#7 C:\Users\Saber\Desktop\npvs\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#8 C:\Users\Saber\Desktop\npvs\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\Saber\Desktop\npvs\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\Saber\Desktop\npvs\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Users\Saber\Desktop\npvs\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Users\Saber\Desktop\npvs\system\rewrite.php(44): require_once('C:\\Users\\Saber\\...')
+#13 {main}
+CRITICAL - 2026-04-29 14:44:33 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth/verify]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `hamkar`
+WHERE `user` = :user:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(296): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\Auth.php(32): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Auth->verify()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Saber\\Desktop\\npvs\\public\\index.php')
+DEBUG - 2026-04-29 14:45:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:45:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:45:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:45:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:46:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-29 14:46:28 --> ErrorException: Undefined array key "account_link"
+[Method: POST, Route: user/purchase/add]
+in APPPATH\Controllers\User.php on line 131.
+ 1 APPPATH\Controllers\User.php(131): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "account_link"', 'C:\\Users\\Saber\\Desktop\\npvs\\app\\Controllers\\User.php', 131)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\User->newPurchase()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Saber\\Desktop\\npvs\\public\\index.php')
+DEBUG - 2026-04-29 14:46:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-29 14:46:47 --> Unknown column 'account_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1841): CodeIgniter\Database\BaseConnection->query('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')', null, false)
+ 5 SYSTEMPATH\Database\BaseBuilder.php(2230): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+ 6 SYSTEMPATH\Model.php(382): CodeIgniter\Database\BaseBuilder->insertBatch([...], null, 100)
+ 7 SYSTEMPATH\BaseModel.php(1006): CodeIgniter\Model->doInsertBatch([...], null, 100, false)
+ 8 APPPATH\Controllers\User.php(165): CodeIgniter\BaseModel->insertBatch([...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\User->newPurchase()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Saber\\Desktop\\npvs\\public\\index.php')
+CRITICAL - 2026-04-29 14:46:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'account_name' in 'field list'
+[Method: POST, Route: user/purchase/add]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1841): CodeIgniter\Database\BaseConnection->query('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')', null, false)
+ 2 SYSTEMPATH\Database\BaseBuilder.php(2230): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+ 3 SYSTEMPATH\Model.php(382): CodeIgniter\Database\BaseBuilder->insertBatch([...], null, 100)
+ 4 SYSTEMPATH\BaseModel.php(1006): CodeIgniter\Model->doInsertBatch([...], null, 100, false)
+ 5 APPPATH\Controllers\User.php(165): CodeIgniter\BaseModel->insertBatch([...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\User->newPurchase()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Saber\\Desktop\\npvs\\public\\index.php')
+CRITICAL - 2026-04-29 14:46:47 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'account_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1841): CodeIgniter\Database\BaseConnection->query('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')', null, false)
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2230): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+ 5 SYSTEMPATH\Model.php(382): CodeIgniter\Database\BaseBuilder->insertBatch([...], null, 100)
+ 6 SYSTEMPATH\BaseModel.php(1006): CodeIgniter\Model->doInsertBatch([...], null, 100, false)
+ 7 APPPATH\Controllers\User.php(165): CodeIgniter\BaseModel->insertBatch([...])
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\User->newPurchase()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Saber\\Desktop\\npvs\\public\\index.php')
+CRITICAL - 2026-04-29 14:46:47 --> [Caused by] mysqli_sql_exception: Unknown column 'account_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1841): CodeIgniter\Database\BaseConnection->query('INSERT INTO `purchases` (`account_id`, `account_name`, `account_tag`, `created_at`, `hamkar_id`, `service_id`, `updated_at`, `user_name`)
+VALUES (\'8\',\'سرویس 1 گیگ با زمان نامحدود\',\'ttp://reddashboard.fathert.ir:2096/sub/c6ubpfvyx20cv1qx\',\'2026-04-29 14:46:47\',\'2\',\'2\',\'2026-04-29 14:46:47\',\'saber\')', null, false)
+ 5 SYSTEMPATH\Database\BaseBuilder.php(2230): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+ 6 SYSTEMPATH\Model.php(382): CodeIgniter\Database\BaseBuilder->insertBatch([...], null, 100)
+ 7 SYSTEMPATH\BaseModel.php(1006): CodeIgniter\Model->doInsertBatch([...], null, 100, false)
+ 8 APPPATH\Controllers\User.php(165): CodeIgniter\BaseModel->insertBatch([...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\User->newPurchase()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Saber\\Desktop\\npvs\\public\\index.php')
+DEBUG - 2026-04-29 14:47:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-29 14:47:10 --> ErrorException: Trying to access array offset on value of type null
+[Method: POST, Route: user/purchase/add]
+in APPPATH\Controllers\User.php on line 131.
+ 1 APPPATH\Controllers\User.php(131): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\Users\\Saber\\Desktop\\npvs\\app\\Controllers\\User.php', 131)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\User->newPurchase()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Saber\\Desktop\\npvs\\public\\index.php')
+DEBUG - 2026-04-29 14:48:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:48:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:48:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:48:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:48:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:48:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:48:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:48:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:49:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-29 14:49:02 --> ErrorException: Trying to access array offset on value of type null
+[Method: POST, Route: admin/purchase/add]
+in APPPATH\Controllers\AdminPurchase.php on line 97.
+ 1 APPPATH\Controllers\AdminPurchase.php(97): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\Users\\Saber\\Desktop\\npvs\\app\\Controllers\\AdminPurchase.php', 97)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AdminPurchase->newPurchase()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminPurchase))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Saber\\Desktop\\npvs\\public\\index.php')
+DEBUG - 2026-04-29 14:49:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:50:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:53:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:53:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:54:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:54:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:54:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:54:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:54:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:54:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:54:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:54:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:54:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:55:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:55:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 14:55:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 15:03:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 15:03:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 15:04:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 15:04:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 15:04:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-29 15:08:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
