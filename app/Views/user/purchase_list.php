@@ -182,7 +182,7 @@
                                                     // این بخش برای استخراج بخشی از لینک است و به نظر می‌رسد درست باشد
                                                     $afterDash = substr($S['link'], strrpos($S['link'], '-') + 1);
                                                     ?>
-                                                    <span class="badge bg-info text-white rounded-1 fw-semibold"><?= $afterDash ?></span>
+                                                    <span class="badge bg-info text-white rounded-1 fw-semibold"><?= $S['id'] ?></span>
                                                 </td>
                                                 <td data-label="لینک">
                                                     <button class="btn btn-sm btn-outline-primary copy-button" onclick="copyLink('<?= htmlspecialchars($S['link']); ?>')">
